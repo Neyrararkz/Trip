@@ -29,7 +29,7 @@ function Weather({ dates, data }) {
     <div className="scroll">
       <table>
         <thead>
-          <tr><th>Дата</th><th>t° max</th><th>Осадки</th><th>Солнце</th><th>Ветер</th><th>Оценка</th></tr>
+          <tr><th>Дата</th><th>Оценка</th><th>t° max</th><th>Осадки</th><th>Солнце</th><th>Ветер</th></tr>
         </thead>
         <tbody>
           {dates.map((date) => {
@@ -47,11 +47,11 @@ function Weather({ dates, data }) {
             return (
               <tr key={date}>
                 <td>{formatDate(date)}</td>
+                <td><b>{dayScore(day, PROFILE)}</b></td>
                 <td>{day.tmax ?? '—'}°</td>
                 <td>{day.rainProb ?? '—'} %</td>
                 <td>{formatSun(day.sunSec)}</td>
                 <td>{day.windMax ?? '—'} км/ч</td>
-                <td><b>{dayScore(day, PROFILE)}</b></td>
               </tr>
             );
           })}
