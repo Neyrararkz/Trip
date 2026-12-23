@@ -37,8 +37,8 @@ function NewTrip() {
   return (
     <form className="card form" onSubmit={submit}>
       <CountryPicker countries={countries} value={country} onChange={setCountry} />
-      <p>Едем в: <b>{countryName(selected)}</b></p>
-      <div className="row">
+      <p>Направление: <b>{countryName(selected)}</b></p>
+      <div className="dates">
         <label className="field">
           Начало
           <input type="date" min={todayLocal()} value={start} onChange={(e) => setStart(e.target.value)} />

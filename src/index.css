@@ -13,6 +13,7 @@ a { color: #1d4ed8; }
 .form { display: grid; gap: 12px; }
 .form p { margin: 0; }
 .field { display: grid; gap: 4px; flex: 1 1 140px; min-width: 0; }
+.dates { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
 input:not([type='checkbox']), select { width: 100%; padding: 8px 10px; font: inherit; border: 1px solid #c5cedb; border-radius: 8px; background: #fff; }
 button { padding: 8px 14px; font: inherit; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; cursor: pointer; }
