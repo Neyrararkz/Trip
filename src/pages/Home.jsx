@@ -4,7 +4,6 @@ import CountryPicker from '../components/CountryPicker.jsx';
 import DataGate from '../components/DataGate.jsx';
 import { useData } from '../DataContext.jsx';
 import { DEFAULT_COUNTRY } from '../data/variant.js';
-import { countryName } from '../lib/borders.js';
 import { todayLocal } from '../lib/date.js';
 import { currencyOf, encodeTrip, MAX_TRIP_DAYS, pluralRu, tripDates } from '../lib/trip.js';
 
@@ -37,7 +36,6 @@ function NewTrip() {
   return (
     <form className="card form" onSubmit={submit}>
       <CountryPicker countries={countries} value={country} onChange={setCountry} />
-      <p>Направление: <b>{countryName(selected)}</b></p>
       <div className="dates">
         <label className="field">
           Начало

@@ -18,6 +18,11 @@ a { color: #1d4ed8; }
 input:not([type='checkbox']), select { width: 100%; padding: 8px 10px; font: inherit; border: 1px solid #c5cedb; border-radius: 8px; background: #fff; }
 button { padding: 8px 14px; font: inherit; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; cursor: pointer; }
 button:disabled { opacity: .5; cursor: not-allowed; }
+.picker { position: relative; }
+.options { position: absolute; top: 100%; left: 0; right: 0; z-index: 1; max-height: 240px; overflow-y: auto; margin: 4px 0 0; padding: 4px; list-style: none; background: #fff; border: 1px solid #c5cedb; border-radius: 8px; box-shadow: 0 6px 20px rgba(20, 40, 80, .15); }
+.options li { padding: 8px 10px; border-radius: 6px; }
+.options [role='option'] { cursor: pointer; }
+.options [role='option']:hover, .options [aria-selected='true'] { background: #e8effd; }
 .muted { color: #5b6675; }
 .error { color: #b3261e; }
 .flag { vertical-align: middle; height: auto; }
