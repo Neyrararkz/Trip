@@ -1,0 +1,84 @@
+{
+  "results": [
+    {
+      "name": "Ankara",
+      "latitude": 39.91987,
+      "longitude": 32.85427,
+      "country_code": "TR",
+      "feature_code": "PPLC",
+      "admin1": "Ankara"
+    },
+    {
+      "name": "Ankaran",
+      "latitude": 45.57902,
+      "longitude": 13.73616,
+      "country_code": "SI",
+      "feature_code": "PPLA",
+      "admin1": "Municipality of Ankaran"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -25.46667,
+      "longitude": 45.68333,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Androy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -25.43333,
+      "longitude": 45.71667,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Androy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -25.28333,
+      "longitude": 45.61667,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Androy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -25.16667,
+      "longitude": 45.7,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Androy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -25.1,
+      "longitude": 46.38333,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Anosy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -24.8,
+      "longitude": 45.1,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Androy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -24.8,
+      "longitude": 45.08333,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Androy Region"
+    },
+    {
+      "name": "Ankara",
+      "latitude": -24.26667,
+      "longitude": 46.21667,
+      "country_code": "MG",
+      "feature_code": "PPL",
+      "admin1": "Anosy Region"
+    }
+  ]
+}
